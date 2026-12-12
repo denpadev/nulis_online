@@ -1,0 +1,29 @@
+{
+  "name": "nulis-online",
+  "version": "2.0.1",
+  "description": "Nulis Online — tulis catatan dengan tulisan tangan digital di atas pilihan kertas, lalu unduh hasilnya sebagai PNG HD. Dibuat oleh denpadev.",
+  "main": "index.js",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "check": "node --check index.js && node --check public/js/app.js",
+    "test": "node --check index.js && node --check public/js/app.js && node test/smoke.test.js"
+  },
+  "keywords": [
+    "nulis-online",
+    "handwriting",
+    "canvas",
+    "tulisan-tangan"
+  ],
+  "author": "denpadev",
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "compression": "^1.7.5",
+    "express": "^4.21.2"
+  }
+}

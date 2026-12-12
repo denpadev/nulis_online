@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nulis Online — Tulis Tangan Digital, Unduh PNG HD</title>
+  <meta name="description" content="Nulis Online by denpadev: tulis catatan dengan puluhan font tulisan tangan di atas kertas bergaris, folio, dan HVS. Live preview, warna tinta bebas, unduh PNG HD. Gratis, ringan, tanpa daftar." />
+  <meta name="author" content="denpadev" />
+  <meta name="theme-color" content="#fdfbf7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#101318" media="(prefers-color-scheme: dark)" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nulis Online — Tulis Tangan Digital" />
+  <meta property="og:description" content="Lagi mager nulis? Tulis di Nulis Online aja — puluhan font tangan, 7 pilihan kertas, unduh PNG HD. Oleh denpadev." />
+  <meta property="og:image" content="/assets/buku_1.jpg" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="/assets/favicon.png" type="image/png" />
+  <link rel="preload" href="/css/style.css?v=3" as="style" />
+  <link rel="stylesheet" href="/css/style.css?v=3" />
+  <script src="/js/theme.js?v=3"></script>
+</head>
+<body>
+  <a class="skip-link" href="#nulis">Lewati ke editor</a>
+
+  <!-- ===== Navigasi ===== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#beranda" class="brand" aria-label="Nulis Online — ke beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        </span>
+        <span class="brand-text">Nulis<em>Online</em></span>
+      </a>
+
+      <button class="icon-btn nav-toggle" id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#cara">Cara Pakai</a>
+        <a href="#faq">FAQ</a>
+        <a href="#nulis" class="btn btn-primary btn-sm">Mulai Nulis</a>
+      </nav>
+
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema terang/gelap" title="Ganti tema">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">✍️ Tulis tangan, tanpa pegal</span>
+          <h1>Tulis catatan serapi tulisan tangan, <span class="hl">langsung dari browser.</span></h1>
+          <p class="lead">
+            Ketik teksmu, pilih font tulisan tangan dan kertas favorit, lalu unduh
+            hasilnya sebagai gambar PNG — siap dikumpulkan, dibagikan, atau dicetak.
+          </p>
+          <div class="hero-actions">
+            <a href="#nulis" class="btn btn-primary btn-lg">
+              Mulai Nulis
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#cara" class="btn btn-ghost btn-lg">Cara pakai</a>
+          </div>
+          <ul class="hero-stats" aria-label="Statistik Nulis Online">
+            <li><strong id="statFonts">37</strong><span>font tangan</span></li>
+            <li><strong id="statPapers">7</strong><span>pilihan kertas</span></li>
+            <li><strong id="statDownloads">0</strong><span>unduhanmu di perangkat ini</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-paper">
+            <img src="/assets/buku_1.jpg" alt="" width="600" height="894" />
+            <div class="hero-sample">
+              <span class="hs-date">Sabtu, 12 Desember 2026</span>
+              <span class="hs-line">Belajar itu mudah kalau</span>
+              <span class="hs-line">ditulis dengan rapi…</span>
+              <span class="hs-line hs-faint">— catatan hari ini</span>
+            </div>
+          </div>
+          <div class="hero-chip chip-ink">
+            <span class="dot dot-blue"></span> Tinta biru pulpen
+          </div>
+          <div class="hero-chip chip-hd">PNG HD · 1800px</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Editor ===== -->
+    <section class="section editor-section" id="nulis">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Editor</span>
+          <h2>Buat tulisanmu sekarang</h2>
+          <p>Semua perubahan langsung terlihat di pratinjau. Draf tersimpan otomatis di browser — tidak ada yang dikirim ke server.</p>
+        </div>
+
+        <div class="editor-grid">
+          <!-- Formulir -->
+          <form class="card form-card" id="editorForm" novalidate>
+            <div class="field">
+              <label for="fontSelect">Font tulisan tangan</label>
+              <div class="font-preview" id="fontPreview" data-font="0" aria-hidden="true">Aa Bb Cc Dd Ee 123</div>
+              <select id="fontSelect" name="font"></select>
+            </div>
+
+            <fieldset class="field">
+              <legend>Pilih kertas</legend>
+              <div class="paper-grid" id="paperGrid" role="radiogroup" aria-label="Pilih kertas"></div>
+            </fieldset>
+
+            <div class="field-row">
+              <div class="field">
+                <span class="field-label" id="inkLabel">Warna tinta</span>
+                <div class="ink-row" role="group" aria-labelledby="inkLabel" id="inkSwatches">
+                  <label class="ink-custom" title="Warna kustom" id="inkCustomWrap">
+                    <input type="color" id="inkCustom" value="#1d3fae" aria-label="Pilih warna tinta kustom" />
+                    <span aria-hidden="true">+</span>
+                  </label>
+                </div>
+              </div>
+              <div class="field">
+                <label for="dateInput">Tanggal</label>
+                <input type="date" id="dateInput" name="date" />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="sizeRange">Ukuran tulisan <output id="sizeVal" for="sizeRange">21px</output></label>
+                <input type="range" id="sizeRange" min="12" max="30" step="1" value="21" />
+              </div>
+              <div class="field">
+                <label for="spacingRange">Spasi baris <output id="spacingVal" for="spacingRange">100%</output></label>
+                <input type="range" id="spacingRange" min="80" max="160" step="5" value="100" />
+              </div>
+            </div>
+
+            <div class="field-row field-row-3">
+              <div class="field">
+                <label for="nameInput">Nama</label>
+                <input type="text" id="nameInput" placeholder="cth: denpadev" maxlength="40" autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="kelasInput">Kelas</label>
+                <input type="text" id="kelasInput" placeholder="cth: 7B" maxlength="20" />
+              </div>
+              <div class="field">
+                <label for="mapelInput">Mata pelajaran <span class="optional">(opsional)</span></label>
+                <input type="text" id="mapelInput" placeholder="cth: Bahasa Indonesia" maxlength="40" />
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="contentInput">Isi tulisan</label>
+                <button type="button" class="link-btn" id="btnSample">Isi contoh</button>
+              </div>
+              <textarea id="contentInput" rows="9" placeholder="Ketik catatanmu di sini…&#10;&#10;Baris baru akan tampil apa adanya di atas kertas." aria-describedby="wordCount"></textarea>
+              <p class="field-hint" id="wordCount">0 kata · 0 karakter</p>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="qualityLabel">Kualitas unduhan</span>
+              <div class="segmented" role="radiogroup" aria-labelledby="qualityLabel">
+                <label><input type="radio" name="quality" value="1" /><span>PNG · 600px</span></label>
+                <label><input type="radio" name="quality" value="2" checked /><span>HD · 1200px</span></label>
+                <label><input type="radio" name="quality" value="3" /><span>Ultra · 1800px</span></label>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg" id="btnDownload">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></svg>
+                Unduh Hasil
+              </button>
+              <button type="button" class="btn btn-danger-ghost btn-lg" id="btnClear">Hapus Semua</button>
+            </div>
+            <p class="field-hint">Tip: tekan <kbd>Ctrl</kbd>+<kbd>Enter</kbd> untuk langsung mengunduh.</p>
+          </form>
+
+          <!-- Pratinjau -->
+          <div class="preview-col">
+            <div class="card preview-card">
+              <div class="preview-head">
+                <h3>Pratinjau langsung</h3>
+                <span class="live-badge"><span class="live-dot" aria-hidden="true"></span>Live</span>
+              </div>
+              <canvas id="previewCanvas" width="600" height="894" role="img"
+                aria-label="Pratinjau tulisan tangan di atas kertas yang dipilih"></canvas>
+              <p class="overflow-hint" id="overflowHint" role="note" hidden>
+                ⚠️ Ada teks yang tidak muat di kertas dan akan terpotong saat diunduh.
+                Kurangi isi, kecilkan ukuran tulisan, atau rapatkan spasi baris.
+              </p>
+            </div>
+            <p class="preview-note">Hasil unduhan tidak menyertakan teks bayangan pada pratinjau kosong.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Fitur ===== -->
+    <section class="section" id="fitur">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Fitur</span>
+          <h2>Kenapa Nulis Online v2?</h2>
+          <p>Ditulis ulang dari nol — lebih ringan, lebih cepat, dan semua fitur lama yang rusak sudah diperbaiki.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="card feature-card">
+            <span class="feature-icon" aria-hidden="true">👀</span>
+            <h3>Live preview instan</h3>
+            <p>Setiap ketikan langsung tergambar di atas kertas, tanpa perlu memuat ulang halaman.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="feature-icon" aria-hidden="true">🔤</span>
+            <h3>37 font tulisan tangan</h3>
+            <p>Dari yang rapi sampai yang artistik. Font hanya diunduh saat dipilih — halaman tetap ringan.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="feature-icon" aria-hidden="true">📄</span>
+            <h3>7 pilihan kertas</h3>
+            <p>Buku bergaris, folio, sampai HVS polos. Posisi tulisan otomatis menyesuaikan garis kertasnya.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="feature-icon" aria-hidden="true">🖊️</span>
+            <h3>Warna tinta bebas</h3>
+            <p>Hitam, biru pulpen, merah, dan warna kustom apa pun — pilih lewat palet atau color picker.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="feature-icon" aria-hidden="true">⬇️</span>
+            <h3>Unduh PNG HD</h3>
+            <p>Ekspor sampai 1800px (Ultra 3×) untuk hasil akhir yang tajam saat dicetak atau dibagikan.</p>
+          </article>
+          <article class="card feature-card">
+            <span class="feature-icon" aria-hidden="true">💾</span>
+            <h3>Draf tersimpan otomatis</h3>
+            <p>Nama, kelas, teks, sampai pilihan font tersimpan di browser. Tutup halaman, lanjutkan nanti.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cara pakai ===== -->
+    <section class="section section-alt" id="cara">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Cara pakai</span>
+          <h2>Tiga langkah, selesai</h2>
+        </div>
+        <ol class="steps">
+          <li class="card step-card">
+            <span class="step-num">1</span>
+            <h3>Isi kepala &amp; teks</h3>
+            <p>Isi nama, kelas, mata pelajaran, tanggal, lalu ketik isi catatanmu.</p>
+          </li>
+          <li class="card step-card">
+            <span class="step-num">2</span>
+            <h3>Atur tampilan</h3>
+            <p>Pilih font, kertas, warna tinta, ukuran, dan spasi baris sampai pas di pratinjau.</p>
+          </li>
+          <li class="card step-card">
+            <span class="step-num">3</span>
+            <h3>Unduh hasilnya</h3>
+            <p>Klik <strong>Unduh Hasil</strong> untuk menyimpan PNG. Selesai — tanganmu aman dari pegal.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Sering ditanyakan</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Apakah Nulis Online gratis?</summary>
+            <p>Ya, sepenuhnya gratis. Tidak perlu daftar, tidak ada watermark pada hasil unduhan.</p>
+          </details>
+          <details>
+            <summary>Kemana teks saya dikirim?</summary>
+            <p>Tidak kemana-mana. Semua proses berjalan di browsermu; draf hanya disimpan di localStorage perangkatmu sendiri.</p>
+          </details>
+          <details>
+            <summary>Kenapa tulisan di pratinjau terlihat berbeda ketajamannya dengan hasil unduhan?</summary>
+            <p>Pratinjau sengaja digambar pada resolusi standar (600px) agar ringan. Gunakan kualitas HD atau Ultra saat mengunduh untuk hasil yang jauh lebih tajam.</p>
+          </details>
+          <details>
+            <summary>Font favorit saya tidak berubah saat dipilih, bagaimana?</summary>
+            <p>Font dimuat on-demand dan butuh sesaat untuk menampilkan pratinjaunya. Jika jaringanmu lambat, tunggu sebentar — atau pilih kembali font tersebut.</p>
+          </details>
+          <details>
+            <summary>Bolehkah saya memakai hasil tulisan untuk tugas sekolah?</summary>
+            <p>Boleh. Nulis Online dibuat justru untuk membantu catatan dan tugas. Tetap pastikan isi tulisannya hasil karyamu sendiri, ya.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <h2>Tangan pegal karena menyalin catatan?</h2>
+          <p>Mending Nulis Online aja — dijamin tangan nggak bakal pegal.</p>
+          <a href="#nulis" class="btn btn-primary btn-lg">Mulai Nulis Sekarang</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <a href="#beranda" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        </span>
+        <span class="brand-text">Nulis<em>Online</em></span>
+      </a>
+      <p>© <span id="year">2026</span> Nulis Online · Dibuat dengan ❤️ oleh <strong>denpadev</strong></p>
+      <nav class="footer-nav" aria-label="Navigasi bawah">
+        <a href="#fitur">Fitur</a>
+        <a href="#cara">Cara Pakai</a>
+        <a href="#faq">FAQ</a>
+        <a href="#nulis">Editor</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/js/app.js?v=3" defer></script>
+</body>
+</html>
