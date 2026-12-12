@@ -21,18 +21,6 @@ Dibuat dan dirawat oleh **[denpadev](https://github.com/denpadev)**.
 - **Tema terang/gelap**, responsif penuh di HP, dan dapat diakses keyboard
   (`Ctrl+Enter` / `Ctrl+S` untuk mengunduh).
 
-## 🚑 Patch v2.0.1 — perbaikan bug tersembunyi
-
-Hasil audit lanjutan (dibuktikan dengan uji otomatis + browser):
-
-- **Kepala surat menabrak tanggal**: nama/kelas yang panjang kini diperkecil otomatis bersama tanggalnya, dan dipotong elipsis hanya sebagai jalan terakhir — tidak lagi meluber/menimpah.
-- **Mata pelajaran menabrak isi** di kertas polos (HVS): isi digeser ke bawah melewati baris kepala bila perlu.
-- **Teks berlebih terpotong diam-diam**: kini ada peringatan kuning di pratinjau *dan* toast saat mengunduh.
-- **Ukuran tulisan buatanmu direset paksa** setiap ganti kertas → kini ukuran manual dipertahankan.
-- **Tanggal yang dikosongkan dihidupkan kembali** diam-diam → kini dihormati; tanggal kalender tidak nyata (mis. `2026-02-30`) juga ditolak.
-- **Tombol “+” warna kustom miring** (spesifisitas CSS kalah oleh `.field label`) → kini tepat di tengah & fokus keyboard terlihat.
-- **Race saat mengunduh**: hasil unduhan kini memakai potret pilihan saat tombol ditekan, dobel-klik/`Ctrl+Enter` tidak menumpuk, dan ada fallback `toDataURL` bila `toBlob` gagal.
-
 ## 🧱 Teknologi
 
 Sengaja dibuat seringan mungkin — **tanpa framework frontend, tanpa build step**:
